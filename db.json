@@ -1,0 +1,581 @@
+{
+  "popularCourses": [
+    {
+      "id": 1,
+      "title": "DataBase Management Course",
+      "description": "...",
+      "imageSrc": "/assets/images/database-management-image1.webp"
+    },
+    {
+      "id": 2,
+      "title": "Information Security Course",
+      "description": "...",
+      "imageSrc": "/assets/images/Info-security.webp"
+    },
+    {
+      "id": 3,
+      "title": "Web Design & Development Course",
+      "description": "...",
+      "imageSrc": "/assets/images/Learn-Web-Development.webp"
+    },
+    {
+      "id": 4,
+      "title": "System Analysis And Design",
+      "description": "...",
+      "imageSrc": "/assets/images/system-analysis.webp"
+    }
+  ],
+  "instructors": [
+    {
+      "id": 1,
+      "name": "instructor 1",
+      "imageSrc": "/assets/images/generic-male-avatar.webp"
+    },
+    {
+      "id": 2,
+      "name": "instructor 2",
+      "imageSrc": "/assets/images/generic-male-avatar.webp"
+    },
+    {
+      "id": 3,
+      "name": "instructor 3",
+      "imageSrc": "/assets/images/generic-male-avatar.webp"
+    },
+    {
+      "id": 4,
+      "name": "instructor 4",
+      "imageSrc": "/assets/images/f686c3793021c20c9b57f7e8b301a4e8.png"
+    }
+  ],
+  "news": [
+    {
+      "id": 1,
+      "imageSrc": "/assets/images/event1-pexels-photo-262454-120x80.jpeg",
+      "title": "Event One",
+      "author": "Williams",
+      "date": "July, 5th 2024"
+    },
+    {
+      "id": 2,
+      "imageSrc": "https://elearningwp.thimpress.com/demo-04/wp-content/uploads/sites/10/2015/06/pexels-photo-147408-120x80.jpeg",
+      "title": "Event Two",
+      "author": "Williams",
+      "date": "July, 5th 2024"
+    },
+    {
+      "id": 3,
+      "imageSrc": "https://elearningwp.thimpress.com/demo-04/wp-content/uploads/sites/10/2015/05/color-paint-palette-wall-painting-120x80.jpg",
+      "title": "Event Three",
+      "author": "Williams",
+      "date": "July, 5th 2024"
+    }
+  ],
+  "footerLinks": [
+    {
+      "title": "COMPANY",
+      "items": [
+        { "label": "Courses", "href": "#" },
+        { "label": "LP Checkout", "href": "#" },
+        { "label": "LP Profile", "href": "#" },
+        { "label": "Register", "href": "#" },
+        { "label": "Membership", "href": "#" }
+      ]
+    },
+    {
+      "title": "LINK",
+      "items": [
+        { "label": "About us", "href": "#" },
+        { "label": "Become a teacher", "href": "#" },
+        { "label": "Gallery", "href": "#" },
+        { "label": "Services", "href": "#" },
+        { "label": "Contact us", "href": "#" }
+      ]
+    },
+    {
+      "title": "SUPPORT",
+      "items": [
+        { "label": "Account", "href": "#" },
+        { "label": "All instructors", "href": "#" },
+        { "label": "Blog", "href": "#" },
+        { "label": "Shop", "href": "#" }
+      ]
+    }
+  ],
+  "footerGallery": [
+    {
+      "src": "https://elearningwp.thimpress.com/demo-04/wp-content/uploads/sites/10/2023/01/course-2-1-150x150.jpg"
+    },
+    {
+      "src": "https://elearningwp.thimpress.com/demo-04/wp-content/uploads/sites/10/2015/06/pexels-photo-40120-150x150.jpeg"
+    },
+    {
+      "src": "https://elearningwp.thimpress.com/demo-04/wp-content/uploads/sites/10/2023/01/react-course-17-1-150x150.jpg"
+    },
+    {
+      "src": "https://elearningwp.thimpress.com/demo-04/wp-content/uploads/sites/10/2017/03/pexels-photo-209137-150x150.jpeg"
+    },
+    {
+      "src": "https://elearningwp.thimpress.com/demo-04/wp-content/uploads/sites/10/2017/03/bow-tie-businessman-fashion-man-150x150.jpg"
+    },
+    {
+      "src": "https://elearningwp.thimpress.com/demo-04/wp-content/uploads/sites/10/2017/03/pexels-photo-159888-150x150.jpeg"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "Digital Marketing Fundamentals",
+      "description": "Master the essentials of digital marketing, including SEO, social media, and content strategy with hands-on projects.",
+      "category": "Digital Marketing",
+      "level": "Beginner",
+      "duration": "6 weeks",
+      "students": "1.2k",
+      "rating": "4.8",
+      "price": "99",
+      "bgClass": "bg-gradient-pink",
+      "icon": "📱",
+      "image": "/assets/images/pexels-element5-1370295.webp"
+    }, 
+    {
+      "id": 2,
+      "title": "Introduction to Web Development",
+      "description": "Learn the basics of HTML, CSS, and JavaScript to build your first responsive website from scratch.",
+      "category": "Web Development",
+      "level": "Beginner",
+      "duration": "8 weeks",
+      "students": "2.1k",
+      "rating": "4.9",
+      "price": "79",
+      "bgClass": "bg-gradient-blue",
+      "icon": "💻",
+      "image": "/assets/images/Learn-Web-Development.webp"
+    },
+    {
+      "id": 3,
+      "title": "React for Beginners",
+      "description": "Build interactive user interfaces and learn modern frontend development using React and component-based architecture.",
+      "category": "Frontend Development",
+      "level": "Intermediate",
+      "duration": "6 weeks",
+      "students": "3.5k",
+      "rating": "4.7",
+      "price": "120",
+      "bgClass": "bg-gradient-cyan",
+      "icon": "⚛️",
+      "image": "/assets/images/images-book-1-5.png"
+    },
+    {
+      "id": 4,
+      "title": "Node.js & Express Crash Course",
+      "description": "Learn how to create scalable server-side applications with Node.js and Express framework.",
+      "category": "Backend Development",
+      "level": "Intermediate",
+      "duration": "5 weeks",
+      "students": "2.8k",
+      "rating": "4.6",
+      "price": "110",
+      "bgClass": "bg-gradient-green",
+      "icon": "🧠",
+      "image": "/assets/images/database-management-image1.webp"
+    },
+    {
+      "id": 5,
+      "title": "UI/UX Design Essentials",
+      "description": "Understand design principles, wireframing, prototyping, and user testing to create intuitive digital experiences.",
+      "category": "Design",
+      "level": "Beginner",
+      "duration": "7 weeks",
+      "students": "1.9k",
+      "rating": "4.8",
+      "price": "95",
+      "bgClass": "bg-gradient-purple",
+      "icon": "🎨",
+      "image": "/assets/images/pexels-pixabay-41949.webp"
+    },
+    {
+      "id": 6,
+      "title": "Advanced JavaScript Techniques",
+      "description": "Deep dive into closures, promises, async/await, and ES6+ features to master JavaScript like a pro.",
+      "category": "Programming",
+      "level": "Advanced",
+      "duration": "6 weeks",
+      "students": "2.3k",
+      "rating": "4.9",
+      "price": "130",
+      "bgClass": "bg-gradient-orange",
+      "icon": "📘",
+      "image": "/assets/images/images-book-1-5.png"
+    },
+    {
+      "id": 7,
+      "title": "Python for Data Analysis",
+      "description": "Learn how to analyze data using Python libraries like pandas, NumPy, and Matplotlib.",
+      "category": "Data Science",
+      "level": "Intermediate",
+      "duration": "8 weeks",
+      "students": "4.1k",
+      "rating": "4.8",
+      "price": "140",
+      "bgClass": "bg-gradient-yellow",
+      "icon": "🐍",
+      "image": "/assets/images/pexels-pixabay-41949.webp"
+    },
+    {
+      "id": 8,
+      "title": "Machine Learning with Python",
+      "description": "Build predictive models and understand algorithms like regression, decision trees, and neural networks.",
+      "category": "Artificial Intelligence",
+      "level": "Advanced",
+      "duration": "10 weeks",
+      "students": "3.8k",
+      "rating": "4.7",
+      "price": "199",
+      "bgClass": "bg-gradient-indigo",
+      "icon": "🤖",
+      "image": "/assets/images/pexels-pixabay-41949.webp"
+    },
+    {
+      "id": 9,
+      "title": "Database Management with MongoDB",
+      "description": "Learn how to design, query, and manage NoSQL databases using MongoDB for modern web apps.",
+      "category": "Database",
+      "level": "Intermediate",
+      "duration": "5 weeks",
+      "students": "2.4k",
+      "rating": "4.6",
+      "price": "99",
+      "bgClass": "bg-gradient-green",
+      "icon": "🗄️",
+      "image": "/assets/images/database-management-image1.webp"
+    },
+    {
+      "id": 10,
+      "title": "Cloud Computing with AWS",
+      "description": "Get started with Amazon Web Services to deploy, manage, and scale cloud applications effectively.",
+      "category": "Cloud",
+      "level": "Intermediate",
+      "duration": "7 weeks",
+      "students": "1.7k",
+      "rating": "4.5",
+      "price": "160",
+      "bgClass": "bg-gradient-sky",
+      "icon": "☁️",
+      "image": "/assets/images/pexels-element5-1370295.webp"
+    },
+    {
+      "id": 11,
+      "title": "Cybersecurity Basics",
+      "description": "Understand the fundamentals of securing networks, applications, and systems from cyber threats.",
+      "category": "Cybersecurity",
+      "level": "Beginner",
+      "duration": "6 weeks",
+      "students": "2.9k",
+      "rating": "4.8",
+      "price": "115",
+      "bgClass": "bg-gradient-red",
+      "icon": "🔐",
+      "image": "/assets/images/pexels-pixabay-41949.webp"
+    },
+    {
+      "id": 12,
+      "title": "Full-Stack Web Development",
+      "description": "Become a full-stack developer by mastering frontend (React) and backend (Node.js) technologies.",
+      "category": "Web Development",
+      "level": "Advanced",
+      "duration": "12 weeks",
+      "students": "5.2k",
+      "rating": "4.9",
+      "price": "249",
+      "bgClass": "bg-gradient-teal",
+      "icon": "🧩",
+      "image": "/assets/images/images-book-1-5.png"
+    },
+    {
+      "id": 13,
+      "title": "Figma for Designers",
+      "description": "Design beautiful interfaces, create interactive prototypes, and collaborate effectively using Figma.",
+      "category": "Design",
+      "level": "Beginner",
+      "duration": "4 weeks",
+      "students": "1.5k",
+      "rating": "4.7",
+      "price": "80",
+      "bgClass": "bg-gradient-violet",
+      "icon": "🖌️",
+      "image": "/assets/images/pexels-pixabay-41949.webp"
+    },
+    {
+      "id": 14,
+      "title": "Next.js Masterclass",
+      "description": "Learn server-side rendering, static site generation, and routing with Next.js to build blazing-fast web apps.",
+      "category": "Frontend Development",
+      "level": "Advanced",
+      "duration": "6 weeks",
+      "students": "2.2k",
+      "rating": "4.9",
+      "price": "135",
+      "bgClass": "bg-gradient-cyan",
+      "icon": "⚡",
+      "image": "/assets/images/images-book-1-5.png"
+    },
+    {
+      "id": 15,
+      "title": "Version Control with Git & GitHub",
+      "description": "Track your code, collaborate with others, and manage projects efficiently using Git and GitHub.",
+      "category": "Software Engineering",
+      "level": "Beginner",
+      "duration": "3 weeks",
+      "students": "3.9k",
+      "rating": "4.8",
+      "price": "49",
+      "bgClass": "bg-gradient-gray",
+      "icon": "🌿",
+      "image": "/assets/images/pexels-pixabay-41949.webp"
+    },
+    {
+      "id": 16,
+      "title": "Intro to Artificial Intelligence",
+      "description": "Explore the concepts of AI, from problem-solving to neural networks, and real-world applications.",
+      "category": "Artificial Intelligence",
+      "level": "Beginner",
+      "duration": "6 weeks",
+      "students": "3.4k",
+      "rating": "4.7",
+      "price": "99",
+      "bgClass": "bg-gradient-indigo",
+      "icon": "🧠",
+      "image": "/assets/images/pexels-pixabay-41949.webp"
+    },
+    {
+      "id": 17,
+      "title": "Data Visualization with Tableau",
+      "description": "Create interactive dashboards and visual insights from data using Tableau and storytelling techniques.",
+      "category": "Data Analytics",
+      "level": "Intermediate",
+      "duration": "5 weeks",
+      "students": "1.6k",
+      "rating": "4.6",
+      "price": "119",
+      "bgClass": "bg-gradient-orange",
+      "icon": "📊",
+      "image": "/assets/images/images-book-1-5.png"
+    },
+    {
+      "id": 18,
+      "title": "Mobile App Development with React Native",
+      "description": "Build cross-platform mobile applications using React Native and Expo for Android and iOS.",
+      "category": "Mobile Development",
+      "level": "Intermediate",
+      "duration": "8 weeks",
+      "students": "2.5k",
+      "rating": "4.8",
+      "price": "149",
+      "bgClass": "bg-gradient-blue",
+      "icon": "📱",
+      "image": "/assets/images/pexels-element5-1370295.webp"
+    },
+    {
+      "id": 19,
+      "title": "Agile Project Management",
+      "description": "Learn Scrum, Kanban, and Agile principles to effectively manage software projects.",
+      "category": "Management",
+      "level": "Intermediate",
+      "duration": "4 weeks",
+      "students": "1.3k",
+      "rating": "4.5",
+      "price": "89",
+      "bgClass": "bg-gradient-green",
+      "icon": "🧭",
+      "image": "/assets/images/images-book-1-5.png"
+    },
+    {
+      "id": 20,
+      "title": "Content Creation for Social Media",
+      "description": "Create engaging content for Instagram, YouTube, and TikTok using storytelling and editing tools.",
+      "category": "Digital Marketing",
+      "level": "Beginner",
+      "duration": "5 weeks",
+      "students": "2.0k",
+      "rating": "4.7",
+      "price": "75",
+      "bgClass": "bg-gradient-pink",
+      "icon": "📸",
+      "image": "/assets/images/pexels-pixabay-41949.webp"
+    },
+    {
+      "id": 21,
+      "title": "Blockchain Essentials",
+      "description": "Understand blockchain technology, smart contracts, and decentralized applications (dApps).",
+      "category": "Blockchain",
+      "level": "Intermediate",
+      "duration": "6 weeks",
+      "students": "1.4k",
+      "rating": "4.6",
+      "price": "139",
+      "bgClass": "bg-gradient-teal",
+      "icon": "⛓️",
+      "image": "/assets/images/images-book-1-5.png"
+    },
+    {
+      "id": 22,
+      "title": "DevOps Foundations",
+      "description": "Learn CI/CD pipelines, Docker, and automation to streamline the software delivery process.",
+      "category": "DevOps",
+      "level": "Advanced",
+      "duration": "7 weeks",
+      "students": "2.6k",
+      "rating": "4.8",
+      "price": "159",
+      "bgClass": "bg-gradient-gray",
+      "icon": "⚙️",
+      "image": "/assets/images/pexels-element5-1370295.webp"
+    },
+    {
+      "id": 23,
+      "title": "C++ Programming for Beginners",
+      "description": "Understand the fundamentals of C++ programming and object-oriented design principles.",
+      "category": "Programming",
+      "level": "Beginner",
+      "duration": "6 weeks",
+      "students": "1.9k",
+      "rating": "4.7",
+      "price": "85",
+      "bgClass": "bg-gradient-blue",
+      "icon": "💡",
+      "image": "/assets/images/images-book-1-5.png"
+    },
+    {
+      "id": 24,
+      "title": "UI Animation with Framer Motion",
+      "description": "Add life to your web projects by learning animation and motion design in React with Framer Motion.",
+      "category": "Frontend Development",
+      "level": "Intermediate",
+      "duration": "4 weeks",
+      "students": "1.1k",
+      "rating": "4.8",
+      "price": "99",
+      "bgClass": "bg-gradient-purple",
+      "icon": "🎞️",
+      "image": "/assets/images/pexels-pixabay-41949.webp"
+    },
+    {
+      "id": 25,
+      "title": "Search Engine Optimization (SEO)",
+      "description": "Boost website traffic and visibility by mastering on-page, off-page, and technical SEO strategies.",
+      "category": "Digital Marketing",
+      "level": "Intermediate",
+      "duration": "5 weeks",
+      "students": "2.7k",
+      "rating": "4.9",
+      "price": "109",
+      "bgClass": "bg-gradient-yellow",
+      "icon": "🔍",
+      "image": "/assets/images/images-book-1-5.png"
+    },
+    {
+      "id": 26,
+      "title": "Game Development with Unity",
+      "description": "Build interactive 2D and 3D games using Unity and C#, from design to publishing.",
+      "category": "Game Development",
+      "level": "Intermediate",
+      "duration": "10 weeks",
+      "students": "2.0k",
+      "rating": "4.6",
+      "price": "179",
+      "bgClass": "bg-gradient-red",
+      "icon": "🎮",
+      "image": "/assets/images/pexels-pixabay-41949.webp"
+    },
+    {
+      "id": 27,
+      "title": "Docker & Kubernetes Essentials",
+      "description": "Learn how to containerize applications and manage them at scale using Docker and Kubernetes.",
+      "category": "DevOps",
+      "level": "Advanced",
+      "duration": "8 weeks",
+      "students": "1.8k",
+      "rating": "4.8",
+      "price": "189",
+      "bgClass": "bg-gradient-gray",
+      "icon": "🐳",
+      "image": "/assets/images/images-book-1-5.png"
+    },
+    {
+      "id": 28,
+      "title": "Data Structures & Algorithms in JavaScript",
+      "description": "Strengthen your coding skills by mastering essential algorithms and data structures for interviews.",
+      "category": "Programming",
+      "level": "Advanced",
+      "duration": "8 weeks",
+      "students": "3.2k",
+      "rating": "4.9",
+      "price": "129",
+      "bgClass": "bg-gradient-orange",
+      "icon": "🧮",
+      "image": "/assets/images/pexels-pixabay-41949.webp"
+    },
+    {
+      "id": 29,
+      "title": "Cloud Deployment with Firebase",
+      "description": "Build and deploy scalable web applications using Firebase authentication, Firestore, and hosting.",
+      "category": "Backend Development",
+      "level": "Intermediate",
+      "duration": "5 weeks",
+      "students": "2.3k",
+      "rating": "4.7",
+      "price": "119",
+      "bgClass": "bg-gradient-blue",
+      "icon": "🔥",
+      "image": "/assets/images/images-book-1-5.png"
+    },
+    {
+      "id": 30,
+      "title": "Portfolio Development for Developers",
+      "description": "Learn how to design and build a professional portfolio that showcases your skills and projects.",
+      "category": "Career Development",
+      "level": "Beginner",
+      "duration": "3 weeks",
+      "students": "1.0k",
+      "rating": "4.8",
+      "price": "59",
+      "bgClass": "bg-gradient-pink",
+      "icon": "💼",
+      "image": "/assets/images/pexels-pixabay-41949.webp"
+    }
+  ],
+
+  "testimonials": [
+    {
+      "id": 1,
+      "quote": "The first one Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias officia nesciunt sequi earum optio ullam exercitationem fugiat dicta, esse quia sint unde, illum alias explicabo pariatur aliquid aliquam. Perferendis, porro!",
+      "imageUrl": "https://th.bing.com/th?id=OIP.WfoLILFKTzMLlun2SEPJfQHaIl&w=232&h=269&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2",
+      "altText": "Max Payne",
+      "name": "Max Payne",
+      "title": "Web Developer At Google"
+    },
+    {
+      "id": 2,
+      "quote": "This product has truly transformed our workflow. The intuitive design and powerful features made adoption seamless. Highly recommend it for any team looking to boost productivity!",
+      "imageUrl": "https://placehold.co/150x150/FF5733/FFFFFF?text=Jane+D",
+      "altText": "Jane Doe",
+      "name": "Jane Doe",
+      "title": "Project Manager at Innovate Corp"
+    },
+    {
+      "id": 3,
+      "quote": "An outstanding service! The support team was incredibly responsive and helped us resolve our issues quickly. We couldn't be happier with the results.",
+      "imageUrl": "https://placehold.co/150x150/33FF57/FFFFFF?text=John+S",
+      "altText": "John Smith",
+      "name": "John Smith",
+      "title": "CEO of Tech Solutions"
+    },
+    {
+      "id": 4,
+      "quote": "Absolutely brilliant! The quality and attention to detail are unmatched. It's rare to find a solution that exceeds expectations in every aspect.",
+      "imageUrl": "https://placehold.co/150x150/3357FF/FFFFFF?text=Emily+W",
+      "altText": "Emily White",
+      "name": "Emily White",
+      "title": "Marketing Director at Creative Hub"
+    }
+  ]
+}
